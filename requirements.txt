@@ -1,0 +1,9 @@
+google-genai
+python-dotenv
+pydantic
+google-auth
+google-api-python-client
+sqlalchemy
+psycopg2-binary
+pgvector
+pandas
